@@ -1,0 +1,3 @@
+Welcome to the battleship-go wiki!
+
+More to come soon...
